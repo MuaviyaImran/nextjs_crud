@@ -1,0 +1,30 @@
+[
+  {
+    "id": "2d36b833-af62-4478-bd45-3c01ba1dfb0f",
+    "name": "John Doe",
+    "email": "john.doe1@example.com",
+    "createdAt": "2025-11-14T08:31:13.982Z",
+    "updatedAt": "2025-11-14T08:31:13.982Z"
+  },
+  {
+    "id": "5g69e166-dh95-77ab-eg78-6f34ed4hge3i",
+    "name": "Bob Brown",
+    "email": "bob.brown@example.com",
+    "createdAt": "2025-11-14T08:31:13.982Z",
+    "updatedAt": "2025-11-14T08:31:13.982Z"
+  },
+  {
+    "id": "6h70f277-ei06-88bc-fh89-7g45fe5ihf4j",
+    "name": "Charlie Davis",
+    "email": "charlie.davis@example.com",
+    "createdAt": "2025-11-14T08:31:13.982Z",
+    "updatedAt": "2025-11-14T08:31:13.982Z"
+  },
+  {
+    "id": "7i81g388-fj17-99cd-gi90-8h56gf6jig5k",
+    "name": "Diana Evans",
+    "email": "diana.evans@example.com",
+    "createdAt": "2025-11-14T08:31:13.982Z",
+    "updatedAt": "2025-11-14T08:31:13.982Z"
+  }
+]
